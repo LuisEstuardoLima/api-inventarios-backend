@@ -1,0 +1,84 @@
+[{
+  "_id": {
+    "$oid": "69ad9b8b112dbd0bc0863ab8"
+  },
+  "id_historial": "69ad99df112dbd0bc0863ab4",
+  "id_producto_mysql": 123,
+  "codigo_producto": "PROD-001",
+  "fecha_cambio": {
+    "$date": "2024-05-20T15:30:00.000Z"
+  },
+  "usuario_cambio": "juan.perez",
+  "tipo_cambio": "ACTUALIZACION",
+  "datos_previos": {
+    "precio_unitario": 100,
+    "stock": 50
+  },
+  "datos_nuevos": {
+    "precio_unitario": 110.5,
+    "stock": 45
+  }
+},
+{
+  "_id": {
+    "$oid": "69c062fd93fba3d893482b7d"
+  },
+  "id_historial": "69c062fd93fba3d893482b7c",
+  "id_producto_mysql": 1,
+  "codigo_producto": "LAP001",
+  "fecha_cambio": {
+    "$date": "2026-03-22T21:45:33.329Z"
+  },
+  "usuario_cambio": "admin",
+  "tipo_cambio": "ACTUALIZACION",
+  "datos_previos": {
+    "precio_unitario": 850,
+    "stock": 15
+  },
+  "datos_nuevos": {
+    "precio_unitario": 799.99,
+    "stock": 12
+  }
+},
+{
+  "_id": {
+    "$oid": "69c1d69f6887b040f0db5fe6"
+  },
+  "id_historial": "69c1d69f6887b040f0db5fe5",
+  "id_producto_mysql": 1,
+  "codigo_producto": "LAP001",
+  "fecha_cambio": {
+    "$date": "2026-03-24T00:11:11.499Z"
+  },
+  "usuario_cambio": "admin",
+  "tipo_cambio": "ACTUALIZACION",
+  "datos_previos": {
+    "precio_unitario": 850,
+    "stock": 15
+  },
+  "datos_nuevos": {
+    "precio_unitario": 799.99,
+    "stock": 12
+  }
+},
+{
+  "_id": {
+    "$oid": "69c1dee66887b040f0db5fea"
+  },
+  "id_historial": "69c1dee66887b040f0db5fe9",
+  "id_producto_mysql": 1,
+  "codigo_producto": "LAP001",
+  "fecha_cambio": {
+    "$date": "2026-03-24T00:46:30.069Z"
+  },
+  "usuario_cambio": "admin",
+  "tipo_cambio": "ACTUALIZACION",
+  "datos_previos": {
+    "precio_unitario": 799.99,
+    "stock": 15
+  },
+  "datos_nuevos": {
+    "precio_unitario": 599.99,
+    "stock": 12
+  }
+}]

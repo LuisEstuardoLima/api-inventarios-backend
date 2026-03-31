@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "69ad9bba112dbd0bc0863abb"
+  },
+  "id_comentario": "UUID Generado",
+  "id_producto_mysql": 123,
+  "id_usuario_mysql": 5,
+  "nombre_operador": "Maria Gomez",
+  "fecha_comentario": "2024-05-21T09:15:00Z",
+  "comentario": "El producto llegó con el empaque dañado. Revisar calidad.",
+  "tipo_comentario": "INCIDENCIA"
+},
+{
+  "_id": {
+    "$oid": "69c05c6500583891a6ce1b99"
+  },
+  "id_comentario": "69c05c6500583891a6ce1b98",
+  "id_producto_mysql": 1,
+  "id_usuario_mysql": 2,
+  "nombre_operador": "Operador Juan",
+  "fecha_comentario": {
+    "$date": "2026-03-22T21:17:25.197Z"
+  },
+  "comentario": "Revisar stock, producto con alta demanda",
+  "tipo_comentario": "ALERTA"
+},
+{
+  "_id": {
+    "$oid": "69c0635f93fba3d893482b7f"
+  },
+  "id_comentario": "69c0635f93fba3d893482b7e",
+  "id_producto_mysql": 1,
+  "id_usuario_mysql": 2,
+  "nombre_operador": "Operador Juan",
+  "fecha_comentario": {
+    "$date": "2026-03-22T21:47:11.632Z"
+  },
+  "comentario": "Producto con alta demanda, revisar stock semanalmente",
+  "tipo_comentario": "ALERTA"
+},
+{
+  "_id": {
+    "$oid": "69c1d7126887b040f0db5fe8"
+  },
+  "id_comentario": "69c1d7126887b040f0db5fe7",
+  "id_producto_mysql": 1,
+  "id_usuario_mysql": 2,
+  "nombre_operador": "Operador Juan",
+  "fecha_comentario": {
+    "$date": "2026-03-24T00:13:06.622Z"
+  },
+  "comentario": "Producto con defectos pero funcional, revisar stock semanalmente",
+  "tipo_comentario": "ALERTA"
+}]

@@ -1,0 +1,966 @@
+[{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94808f"
+  },
+  "fecha": {
+    "$date": "2026-03-12T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 17462.34,
+    "productos_vendidos": 31,
+    "ticket_promedio": 2182.7925
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948090"
+  },
+  "fecha": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 8423.460000000001,
+    "productos_vendidos": 28,
+    "ticket_promedio": 1403.91
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948091"
+  },
+  "fecha": {
+    "$date": "2025-10-05T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 10,
+    "ingresos_totales": 35984.03,
+    "productos_vendidos": 61,
+    "ticket_promedio": 3598.403
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948092"
+  },
+  "fecha": {
+    "$date": "2025-10-16T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 11,
+    "ingresos_totales": 12718.3,
+    "productos_vendidos": 30,
+    "ticket_promedio": 1156.209090909091
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948093"
+  },
+  "fecha": {
+    "$date": "2025-12-13T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 5135.72,
+    "productos_vendidos": 24,
+    "ticket_promedio": 1283.93
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948094"
+  },
+  "fecha": {
+    "$date": "2026-02-25T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 6409.18,
+    "productos_vendidos": 16,
+    "ticket_promedio": 1602.295
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948095"
+  },
+  "fecha": {
+    "$date": "2026-01-04T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 10953.97,
+    "productos_vendidos": 29,
+    "ticket_promedio": 1369.24625
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948096"
+  },
+  "fecha": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 9797.86,
+    "productos_vendidos": 30,
+    "ticket_promedio": 1399.6942857142858
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948097"
+  },
+  "fecha": {
+    "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 5228.83,
+    "productos_vendidos": 15,
+    "ticket_promedio": 1045.766
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948098"
+  },
+  "fecha": {
+    "$date": "2025-11-18T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 15438.499999999998,
+    "productos_vendidos": 24,
+    "ticket_promedio": 2205.4999999999995
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d948099"
+  },
+  "fecha": {
+    "$date": "2025-10-09T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 9453.32,
+    "productos_vendidos": 18,
+    "ticket_promedio": 1575.5533333333333
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809a"
+  },
+  "fecha": {
+    "$date": "2026-03-11T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 3,
+    "ingresos_totales": 1324.0300000000002,
+    "productos_vendidos": 8,
+    "ticket_promedio": 441.3433333333334
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809b"
+  },
+  "fecha": {
+    "$date": "2026-02-19T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 7110.27,
+    "productos_vendidos": 31,
+    "ticket_promedio": 790.0300000000001
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809c"
+  },
+  "fecha": {
+    "$date": "2026-02-07T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 3,
+    "ingresos_totales": 3188.77,
+    "productos_vendidos": 11,
+    "ticket_promedio": 1062.9233333333334
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809d"
+  },
+  "fecha": {
+    "$date": "2025-10-27T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 7890.640000000001,
+    "productos_vendidos": 22,
+    "ticket_promedio": 1315.1066666666668
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809e"
+  },
+  "fecha": {
+    "$date": "2025-12-02T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 17971.180000000004,
+    "productos_vendidos": 31,
+    "ticket_promedio": 2246.3975000000005
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d94809f"
+  },
+  "fecha": {
+    "$date": "2025-12-05T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 5367.99,
+    "productos_vendidos": 14,
+    "ticket_promedio": 1341.9975
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a0"
+  },
+  "fecha": {
+    "$date": "2025-10-11T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 5642.42,
+    "productos_vendidos": 22,
+    "ticket_promedio": 940.4033333333333
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a1"
+  },
+  "fecha": {
+    "$date": "2025-09-30T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 9695.109999999999,
+    "productos_vendidos": 25,
+    "ticket_promedio": 1615.8516666666665
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a2"
+  },
+  "fecha": {
+    "$date": "2025-11-05T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 12205.84,
+    "productos_vendidos": 42,
+    "ticket_promedio": 1356.2044444444446
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a3"
+  },
+  "fecha": {
+    "$date": "2026-02-08T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 11070.71,
+    "productos_vendidos": 17,
+    "ticket_promedio": 2767.6775
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a4"
+  },
+  "fecha": {
+    "$date": "2026-02-21T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 11380.18,
+    "productos_vendidos": 34,
+    "ticket_promedio": 1264.4644444444446
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a5"
+  },
+  "fecha": {
+    "$date": "2026-01-18T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 8351.57,
+    "productos_vendidos": 21,
+    "ticket_promedio": 1193.0814285714284
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a6"
+  },
+  "fecha": {
+    "$date": "2025-12-03T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 13960.05,
+    "productos_vendidos": 24,
+    "ticket_promedio": 1745.00625
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a7"
+  },
+  "fecha": {
+    "$date": "2025-12-20T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 28247.95,
+    "productos_vendidos": 49,
+    "ticket_promedio": 3138.661111111111
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a8"
+  },
+  "fecha": {
+    "$date": "2025-11-27T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 8940.01,
+    "productos_vendidos": 19,
+    "ticket_promedio": 1117.50125
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480a9"
+  },
+  "fecha": {
+    "$date": "2025-10-07T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 10770.22,
+    "productos_vendidos": 26,
+    "ticket_promedio": 1538.6028571428571
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480aa"
+  },
+  "fecha": {
+    "$date": "2026-02-20T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 1858.99,
+    "productos_vendidos": 13,
+    "ticket_promedio": 464.7475
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ab"
+  },
+  "fecha": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 14011.840000000002,
+    "productos_vendidos": 24,
+    "ticket_promedio": 2001.6914285714288
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ac"
+  },
+  "fecha": {
+    "$date": "2025-11-29T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 7854.75,
+    "productos_vendidos": 23,
+    "ticket_promedio": 1963.6875
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ad"
+  },
+  "fecha": {
+    "$date": "2026-02-16T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 11595.419999999998,
+    "productos_vendidos": 36,
+    "ticket_promedio": 1449.4274999999998
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ae"
+  },
+  "fecha": {
+    "$date": "2026-03-21T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 13895.370000000003,
+    "productos_vendidos": 32,
+    "ticket_promedio": 1543.9300000000003
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480af"
+  },
+  "fecha": {
+    "$date": "2025-10-14T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 6583.709999999999,
+    "productos_vendidos": 32,
+    "ticket_promedio": 1097.2849999999999
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b0"
+  },
+  "fecha": {
+    "$date": "2026-02-10T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 1289.3200000000002,
+    "productos_vendidos": 13,
+    "ticket_promedio": 322.33000000000004
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b1"
+  },
+  "fecha": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 2,
+    "ingresos_totales": 3530.8599999999997,
+    "productos_vendidos": 9,
+    "ticket_promedio": 1765.4299999999998
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b2"
+  },
+  "fecha": {
+    "$date": "2026-02-11T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 12327.55,
+    "productos_vendidos": 20,
+    "ticket_promedio": 3081.8875
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b3"
+  },
+  "fecha": {
+    "$date": "2025-12-16T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 7981.280000000001,
+    "productos_vendidos": 26,
+    "ticket_promedio": 1596.256
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b4"
+  },
+  "fecha": {
+    "$date": "2025-12-09T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 8679.05,
+    "productos_vendidos": 16,
+    "ticket_promedio": 1735.81
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b5"
+  },
+  "fecha": {
+    "$date": "2026-02-01T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 7500.08,
+    "productos_vendidos": 14,
+    "ticket_promedio": 1875.02
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b6"
+  },
+  "fecha": {
+    "$date": "2025-11-30T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 9536.18,
+    "productos_vendidos": 20,
+    "ticket_promedio": 2384.045
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b7"
+  },
+  "fecha": {
+    "$date": "2025-10-26T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 5048.46,
+    "productos_vendidos": 15,
+    "ticket_promedio": 841.41
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b8"
+  },
+  "fecha": {
+    "$date": "2026-01-03T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 9157.06,
+    "productos_vendidos": 26,
+    "ticket_promedio": 1831.4119999999998
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480b9"
+  },
+  "fecha": {
+    "$date": "2025-10-28T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 9,
+    "ingresos_totales": 21255.260000000002,
+    "productos_vendidos": 37,
+    "ticket_promedio": 2361.695555555556
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ba"
+  },
+  "fecha": {
+    "$date": "2026-02-28T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 11913.77,
+    "productos_vendidos": 27,
+    "ticket_promedio": 1701.967142857143
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480bb"
+  },
+  "fecha": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 3873.67,
+    "productos_vendidos": 16,
+    "ticket_promedio": 645.6116666666667
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480bc"
+  },
+  "fecha": {
+    "$date": "2025-10-21T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 10210.43,
+    "productos_vendidos": 29,
+    "ticket_promedio": 1701.7383333333335
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480bd"
+  },
+  "fecha": {
+    "$date": "2025-11-11T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 17502.46,
+    "productos_vendidos": 28,
+    "ticket_promedio": 2500.3514285714286
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480be"
+  },
+  "fecha": {
+    "$date": "2025-10-06T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 4949.5599999999995,
+    "productos_vendidos": 14,
+    "ticket_promedio": 707.0799999999999
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480bf"
+  },
+  "fecha": {
+    "$date": "2025-10-03T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 3,
+    "ingresos_totales": 4818.09,
+    "productos_vendidos": 8,
+    "ticket_promedio": 1606.03
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c0"
+  },
+  "fecha": {
+    "$date": "2025-11-01T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 16071.01,
+    "productos_vendidos": 28,
+    "ticket_promedio": 3214.202
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c1"
+  },
+  "fecha": {
+    "$date": "2025-10-23T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 2,
+    "ingresos_totales": 2668.4,
+    "productos_vendidos": 5,
+    "ticket_promedio": 1334.2
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c2"
+  },
+  "fecha": {
+    "$date": "2026-03-14T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 10379.28,
+    "productos_vendidos": 23,
+    "ticket_promedio": 1297.41
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c3"
+  },
+  "fecha": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 16766.86,
+    "productos_vendidos": 41,
+    "ticket_promedio": 2095.8575
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c4"
+  },
+  "fecha": {
+    "$date": "2026-02-17T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 24313.820000000003,
+    "productos_vendidos": 36,
+    "ticket_promedio": 3039.2275000000004
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c5"
+  },
+  "fecha": {
+    "$date": "2026-02-15T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 9357.640000000001,
+    "productos_vendidos": 25,
+    "ticket_promedio": 1559.6066666666668
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c6"
+  },
+  "fecha": {
+    "$date": "2026-03-07T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 11231.119999999999,
+    "productos_vendidos": 23,
+    "ticket_promedio": 1871.8533333333332
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c7"
+  },
+  "fecha": {
+    "$date": "2025-12-06T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 2860.86,
+    "productos_vendidos": 18,
+    "ticket_promedio": 572.172
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c8"
+  },
+  "fecha": {
+    "$date": "2025-11-28T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 7,
+    "ingresos_totales": 7012.18,
+    "productos_vendidos": 32,
+    "ticket_promedio": 1001.74
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480c9"
+  },
+  "fecha": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 16867.4,
+    "productos_vendidos": 30,
+    "ticket_promedio": 2108.425
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ca"
+  },
+  "fecha": {
+    "$date": "2025-12-10T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 1,
+    "ingresos_totales": 395.13,
+    "productos_vendidos": 5,
+    "ticket_promedio": 395.13
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480cb"
+  },
+  "fecha": {
+    "$date": "2025-12-14T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 5,
+    "ingresos_totales": 6322.929999999999,
+    "productos_vendidos": 25,
+    "ticket_promedio": 1264.5859999999998
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480cc"
+  },
+  "fecha": {
+    "$date": "2025-11-03T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 3,
+    "ingresos_totales": 5883.06,
+    "productos_vendidos": 12,
+    "ticket_promedio": 1961.0200000000002
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480cd"
+  },
+  "fecha": {
+    "$date": "2025-11-13T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 5660.860000000001,
+    "productos_vendidos": 18,
+    "ticket_promedio": 1415.2150000000001
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480ce"
+  },
+  "fecha": {
+    "$date": "2026-01-05T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 8,
+    "ingresos_totales": 7314.4400000000005,
+    "productos_vendidos": 30,
+    "ticket_promedio": 914.3050000000001
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480cf"
+  },
+  "fecha": {
+    "$date": "2025-10-17T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 6117.170000000001,
+    "productos_vendidos": 20,
+    "ticket_promedio": 1529.2925000000002
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480d0"
+  },
+  "fecha": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 6,
+    "ingresos_totales": 5932.13,
+    "productos_vendidos": 21,
+    "ticket_promedio": 988.6883333333334
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480d1"
+  },
+  "fecha": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 2,
+    "ingresos_totales": 4510.48,
+    "productos_vendidos": 13,
+    "ticket_promedio": 2255.24
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480d2"
+  },
+  "fecha": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 5521.16,
+    "productos_vendidos": 11,
+    "ticket_promedio": 1380.29
+  }
+},
+{
+  "_id": {
+    "$oid": "69c06069581e0bd67d9480d3"
+  },
+  "fecha": {
+    "$date": "2025-11-07T00:00:00.000Z"
+  },
+  "metricas": {
+    "total_ventas": 4,
+    "ingresos_totales": 10286.78,
+    "productos_vendidos": 26,
+    "ticket_promedio": 2571.695
+  }
+}]
